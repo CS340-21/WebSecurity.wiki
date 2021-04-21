@@ -1,4 +1,4 @@
-# Final Report Outline
+# Final Report
 Project: Super Secure Login Page
 
 GitHub Name: Web Security
