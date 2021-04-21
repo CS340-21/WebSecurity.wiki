@@ -34,6 +34,7 @@ Now, the primary customer is undoubtedly people interested in web security such 
 ## 4. Team 
 ### What role did team members have throughout the project?
 We all were responsible for research and development on our website. Measures were taken to ensure that everyone had an equal amount of work on their plate. Overall, I would say all team members contributed equally to the final product. However, Alex Brock did make several huge overhauls to our project that left it in a much better (and functional state) than before. Therefore, he deserves most of the credit when it comes to the current version of our project.
+
 	-Blake
 
 ### Did team member roles change or were they mostly static?
