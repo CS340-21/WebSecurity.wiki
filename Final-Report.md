@@ -1,6 +1,8 @@
 # Final Report Outline
 Project: Super Secure Login Page
+
 GitHub Name: Web Security
+
 Team Name: Scandinavian Defence
 * [Alex Brock](https://github.com/ShrimpyJ)
 * [Blake Childress](https://github.com/ObsidianSkin)
