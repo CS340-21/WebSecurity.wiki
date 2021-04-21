@@ -21,8 +21,11 @@ There were no major changes to requirements besides abandoning the idea of a “
 
 In the end we were left with a nice looking website that hosted a number of intentional (and likely unintentional) vulnerabilities that budding security enthusiasts can explore. Of course, there are things to be expanded upon and changes to be made, but we accomplished the basic goals we set out to complete.
 
-
 ## 2. Customer Value
+### Changes from project proposal
+The initial project direction was a little unsure of where it wanted to go. Was it a website designed to be secure with no content, or were we offering a way to secure already-established pages? In the end, we focused entirely on developing an insecure website for the sake of learning and exploring with nuggested of wisdom sprinkled in. This change was made early on when development really began in February and allowed us to better narrow our focus.
+
+Now, the primary customer is undoubtedly people interested in web security such as developers or hobbyists. They want a place to learn and use the knowledge gained in a semi-practical application, like an insecure login page. Many people are intimidated by fields that require hefty technical prowess, and look for resources that are akin to a garden hose rather than a fire hydrant. Now, the success is measured by the practicality of the exploits presented and the importance of knowledge gained. Furthermore, it is up to us to point new users in the right direction in terms of resources and legality.
 
 ## 3. Technology
 
