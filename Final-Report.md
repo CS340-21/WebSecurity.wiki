@@ -34,7 +34,7 @@ Now, the primary customer is undoubtedly people interested in web security such 
 For Alex: complete first bullet point
 
 ### What works and what does not? Describe tests/results.
-Everything that is on the website and viewable to the user should be functioning as intended. However, pulling from test branches like “blake” or “legacy” may result in broken or unfinished qualities (like the scoreboard on the blake branch). No unit tests were necessary for this project. All developers had local testing including a database that is seperate from the live site (controlled by Alex). Any changes or additions made were on local repos or test branches and ran before pushing to the main/production branch to be implemented into the public website. 
+Everything that is on the website and viewable to the user should be functioning as intended. However, pulling from test branches like “blake” or “legacy” may result in broken or unfinished qualities (like the scoreboard on the blake branch). No unit tests were necessary for this project. All developers had local testing including a database that is separate from the live site (controlled by Alex). Any changes or additions made were on local repos or test branches and ran before pushing to the main/production branch to be implemented into the public website. 
 
 ## 4. Team 
 ### What role did team members have throughout the project?
