@@ -40,5 +40,7 @@ We all were responsible for research and development on our website. Measures we
 As the requirements for our project changed, so did our team roles. As stated previously, the front-end and back-end design for the current website is all thanks to Alex Brock. Blake and Jacob still made contributions inline with their original roles, as did Alex. In the end, Blake, Jacob and Alex made efforts on the security side of research and polishing the website (including the resources accessed through the home page). We all had to assume the mythical role of the “Rockstar Developer”.
 
 ## 5. Project Management
+### Did you complete all of your goals for the product on schedule?
+We met all of our major goals by the end of the project lifespan. These “goals” are different than the ones expressed on our Project Proposal, due to the goal of the project changing. However, these goals were not met entirely on schedule as proposed originally. We (mostly Alex) had to complete a few crunches to complete the implementation in a timely manner. The main reason for this is that we spent many wasted hours trying to get GitHub Pages to bend to our will. 
 
 ## 6. Reflection
