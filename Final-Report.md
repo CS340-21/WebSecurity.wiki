@@ -1,6 +1,5 @@
 # Final Report Outline
 
-## Headline
 * Web Security
 * Scandinavian Defense
 * Alex, Blake, & Jacob
