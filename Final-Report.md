@@ -30,6 +30,11 @@ The initial project direction was a little unsure of where it wanted to go. Was 
 Now, the primary customer is undoubtedly people interested in web security such as developers or hobbyists. They want a place to learn and use the knowledge gained in a semi-practical application, like an insecure login page. Many people are intimidated by fields that require hefty technical prowess, and look for resources that are akin to a garden hose rather than a fire hydrant. Now, the success is measured by the practicality of the exploits presented and the importance of knowledge gained. Furthermore, it is up to us to point new users in the right direction in terms of resources and legality.
 
 ## 3. Technology
+### Architecture: components and their relationships
+For Alex: complete first bullet point
+
+### What works and what does not? Describe tests/results.
+Everything that is on the website and viewable to the user should be functioning as intended. However, pulling from test branches like “blake” or “legacy” may result in broken or unfinished qualities (like the scoreboard on the blake branch). No unit tests were necessary for this project. All developers had local testing including a database that is seperate from the live site (controlled by Alex). Any changes or additions made were on local repos or test branches and ran before pushing to the main/production branch to be implemented into the public website. 
 
 ## 4. Team 
 ### What role did team members have throughout the project?
