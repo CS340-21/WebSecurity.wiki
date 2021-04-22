@@ -31,7 +31,7 @@ Now, the primary customer is undoubtedly people interested in web security such 
 
 ## 3. Technology
 ### Architecture: components and their relationships
-For Alex: complete first bullet point
+Technology has shifted focus as the project requirements have changed. Instead of worrying about a “super secure” website, we instead focus on infrastructure that allows us to host simple exploits and move away from static platforms like GitHub Pages. Site and database hosted on an AWS EC2 server. Backed consists of MariaDB and PHP files which access the database. This straightforward implementation gives easy access to site resources for the user to “hack” into.
 
 ### What works and what does not? Describe tests/results.
 Everything that is on the website and viewable to the user should be functioning as intended. However, pulling from test branches like “blake” or “legacy” may result in broken or unfinished qualities (like the scoreboard on the blake branch). No unit tests were necessary for this project. All developers had local testing including a database that is separate from the live site (controlled by Alex). Any changes or additions made were on local repos or test branches and ran before pushing to the main/production branch to be implemented into the public website. 
